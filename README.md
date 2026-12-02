@@ -55,9 +55,9 @@ y Félix U. Gómez (L1-L3).
 ```
 
 ## Autores
-- Adrián Rodríguez Juan
-- Alehandro Silvano Tanasa
-- Victor Antonio Romeo Trasancos
-- Paolo Cristiano Scuratti
-- Juan Outerelo Sánchez
-- Alejandro Fernández Salamanca
+- Adrián Rodríguez Juan (5S1M-B)
+- Alehandro Silvano Tanasa (5S1M-B)
+- Victor Antonio Romeo Trasancos (5S1M-B)
+- Paolo Cristiano Scuratti (5S1M-B)
+- Juan Outerelo Sánchez (5S1M-B)
+- Alejandro Fernández Salamanca (5S1M-B)
