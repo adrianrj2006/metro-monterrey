@@ -37,8 +37,8 @@ y Félix U. Gómez (L1-L3).
 ```text
 git clone https://github.com/adrianrj2006/metro-monterrey
 ```
-3. Abre Android Studio y selecciona File > Open, eligiendo la carpeta raíz del proyecto clonado.
-4. Selecciona un emulador (AVD) o conecta un móvil Android con la Depuración USB activada y pulsa Run.
+2. Abre Android Studio y selecciona File > Open, eligiendo la carpeta raíz del proyecto clonado.
+3. Selecciona un emulador (AVD) o conecta un móvil Android con la Depuración USB activada y pulsa Run.
 
 
 ## Estructura del Código Fuente
