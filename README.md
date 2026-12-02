@@ -34,9 +34,11 @@ y Félix U. Gómez (L1-L3).
 
 ### Opción 3: Ejecutar desde PC mediante Android Studio
 1. Clona este repositorio en tu equipo utilizando este comando en bash:
+```text
    git clone https://github.com/adrianrj2006/metro-monterrey
-2. Abre Android Studio y selecciona File > Open, eligiendo la carpeta raíz del proyecto clonado.
-3. Selecciona un emulador (AVD) o conecta un móvil Android con la Depuración USB activada y pulsa Run.
+```
+3. Abre Android Studio y selecciona File > Open, eligiendo la carpeta raíz del proyecto clonado.
+4. Selecciona un emulador (AVD) o conecta un móvil Android con la Depuración USB activada y pulsa Run.
 
 
 ## Estructura del Código Fuente
