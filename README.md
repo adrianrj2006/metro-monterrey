@@ -16,3 +16,21 @@ Práctica de Inteligencia Artificial, curso 2026-27 (UPM).
 
 Transbordos: Cuauhtémoc (L1-L2), General Ignacio Zaragoza (L2-L3)
 y Félix U. Gómez (L1-L3).
+
+## Instalación y ejecución
+### Opción 1: Instalar en un móvil Android (APK)
+1. Ve al apartado **[Releases](../../releases/latest)** de este repositorio (en la barra lateral derecha).
+2. Descarga el archivo **`MetroRey.apk`** en su última versión.
+3. Abre el `.apk` desde el gestor de descargas de tu teléfono Android.
+4. Si el sistema lo solicita, activa **"Permitir instalar aplicaciones de origen desconocido"** (o *"Instalar de todas formas"* si salta el aviso de Google Play Protect).
+
+### Opción 2: Ejecutar desde PC mediante Bluestacks
+1. Descarga e instala **`Bluestacks`** desde su página oficial: https://www.bluestacks.com/es/
+2. Descarga el archivo **`MetroRey.apk`** en su última versión.
+3. Arrastra el `.apk` a la pantalla principal del emulador, se instalará automáticamente.
+
+
+### Opción 3: Ejecutar desde PC mediante Android Studio
+1. Clona este repositorio en tu equipo utilizando este comando en bash: git clone https://github.com/adrianrj2006/metro-monterrey
+2. Abre Android Studio y selecciona File > Open, eligiendo la carpeta raíz del proyecto clonado.
+3. Selecciona un emulador (AVD) o conecta un móvil Android con la Depuración USB activada y pulsa Run.
