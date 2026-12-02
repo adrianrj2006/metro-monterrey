@@ -8,6 +8,7 @@ Práctica de Inteligencia Artificial, curso 2026-27 (UPM).
 
 ![Plano del Metro de Monterrey](img/MapaMetroMonterrey.png)
 
+
 ## Líneas y transbordos
 
 - Línea 1 (amarilla): Talleres - Exposición
@@ -16,6 +17,7 @@ Práctica de Inteligencia Artificial, curso 2026-27 (UPM).
 
 Transbordos: Cuauhtémoc (L1-L2), General Ignacio Zaragoza (L2-L3)
 y Félix U. Gómez (L1-L3).
+
 
 ## Instalación y ejecución
 ### Opción 1: Instalar en un móvil Android (APK)
