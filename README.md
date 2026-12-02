@@ -53,3 +53,11 @@ y Félix U. Gómez (L1-L3).
 ├── build.gradle.kts
 └── settings.gradle.kts
 ```
+
+## Autores
+- Adrián Rodríguez Juan
+- Alehandro Silvano Tanasa
+- Victor Antonio Romeo Trasancos
+- Paolo Cristiano Scuratti
+- Juan Outerelo Sánchez
+- Alejandro Fernández Salamanca
