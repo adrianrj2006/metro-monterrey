@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Tema.MetroRutas" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/primario</item>
+        <item name="android:colorAccent">@color/primario</item>
+        <item name="android:windowBackground">@color/fondo</item>
+        <item name="android:statusBarColor">@color/superficie</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

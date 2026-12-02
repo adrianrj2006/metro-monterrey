@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fondo">#0F1117</color>
+    <color name="superficie">#181B24</color>
+    <color name="seccion">#20263A</color>
+    <color name="campo">#262B39</color>
+
+    <color name="texto">#FFFFFF</color>
+    <color name="texto_secundario">#9CA2B3</color>
+
+    <color name="primario">#7B9BFF</color>
+    <color name="primario_suave">#2A3766</color>
+
+    <color name="borde">#3A4054</color>
+
+    <color name="linea1">#F6B43C</color>
+    <color name="linea2">#6BBE4A</color>
+    <color name="linea3">#E8572A</color>
+</resources>

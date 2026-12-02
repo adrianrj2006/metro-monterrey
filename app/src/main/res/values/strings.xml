@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nombre_app">MetroRey</string>
+
+    <string name="origen">Origen</string>
+    <string name="destino">Destino</string>
+    <string name="elegir_origen">Elegir origen</string>
+    <string name="elegir_destino">Elegir destino</string>
+
+
+    <string name="hora">Hora</string>
+    <string name="elegir_hora">Elegir hora</string>
+
+    <string name="filtros">Filtros</string>
+    <string name="lluvia">Lluvia</string>
+    <string name="evitar_transbordos">Evitar transbordos</string>
+
+    <string name="perfil">Perfil</string>
+    <string name="perfil_normal">Normal</string>
+    <string name="perfil_movilidad">Mov. reducida</string>
+    <string name="perfil_equipaje">Equipaje</string>
+
+    <string name="viaje">Viaje</string>
+    <string name="plano">Plano</string>
+    <string name="lineas">Líneas</string>
+    <string name="plano_descripcion">Plano oficial del Metro de Monterrey</string>
+
+    <string name="linea_1">Línea 1</string>
+    <string name="linea_2">Línea 2</string>
+    <string name="linea_3">Línea 3</string>
+    <string name="paradas_linea_1">19 paradas</string>
+    <string name="paradas_linea_2">13 paradas</string>
+    <string name="paradas_linea_3">9 paradas</string>
+
+    <string name="buscar">Buscar ruta</string>
+    <string name="volver">← Volver</string>
+    <string name="itinerario">Itinerario</string>
+    <string name="salida">Salida</string>
+    <string name="llegada">Llegada</string>
+    <string name="flecha">→</string>
+    <string name="hora_vacia">--:--</string>
+    <string name="recorrido">Recorrido</string>
+    <string name="resumen_ruta">Paradas: %1$d · Transbordos: %2$d</string>
+
+    <string name="error_datos">No se han podido cargar los datos del metro</string>
+    <string name="falta_hora">Elige una hora de salida</string>
+    <string name="mismo_origen_destino">El origen y el destino son la misma estación</string>
+    <string name="sin_ruta">No se ha encontrado ninguna ruta</string>
+    <string name="transbordo_a">Transbordo a %1$s</string>
+</resources>

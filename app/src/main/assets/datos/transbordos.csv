@@ -1,0 +1,4 @@
+id_transbordo,id_estacion,linea_a,linea_b
+X01,CUAUHTEMOC,L1,L2
+X02,FELIX_U_GOMEZ,L1,L3
+X03,GENERAL_I_ZARAGOZA,L2,L3
