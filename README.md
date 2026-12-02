@@ -39,6 +39,7 @@ y Félix U. Gómez (L1-L3).
 
 
 ## Estructura del Código Fuente
+```text
 ├── app/src/main/
 │   ├── java/
 │   ├── res/
@@ -47,3 +48,4 @@ y Félix U. Gómez (L1-L3).
 │   └── MapaMetroMonterrey.png
 ├── build.gradle.kts
 └── settings.gradle.kts
+```
