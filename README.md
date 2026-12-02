@@ -1,4 +1,4 @@
-# Metrorrey A*
+# Metrorrey
 
 Aplicación con interfaz gráfica que calcula la ruta óptima entre dos
 estaciones de las líneas 1, 2 y 3 del Metro de Monterrey (Metrorrey)
