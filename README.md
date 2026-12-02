@@ -34,6 +34,7 @@ y Félix U. Gómez (L1-L3).
 
 ### Opción 3: Ejecutar desde PC mediante Android Studio
 1. Clona este repositorio en tu equipo utilizando este comando en bash:
+
    ```text
    git clone https://github.com/adrianrj2006/metro-monterrey
    ```
